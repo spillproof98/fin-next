@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# fin-next – Dynamic Portfolio Dashboard
 
-## Getting Started
+## Tech Stack
+- Next.js (App Router)
+- TypeScript
+- Tailwind CSS
+- Node.js (API routes)
 
-First, run the development server:
+## Features
+- Mobile number login
+- Live CMP from Yahoo Finance
+- Fundamentals from Google Finance
+- Excel-based holdings
+- Sector-wise portfolio grouping
+- Auto refresh every 15 seconds
+- Fully responsive UI
 
+## Setup
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+# 📄 `TECHNICAL_DOCUMENT.md`
+**(Interview-critical)**
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```md
+# Technical Overview – fin-next
 
-## Learn More
+## Data Source
+Holdings originate from an Excel file converted into JSON.
+This JSON acts as the single source of truth.
 
-To learn more about Next.js, take a look at the following resources:
+## Market Data
+- Yahoo Finance: Current Market Price (CMP)
+- Google Finance: P/E ratio and earnings
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Both are accessed via server-side scraping.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Caching
+To avoid rate limiting, responses are cached in memory for 15 seconds.
 
-## Deploy on Vercel
+## Calculations
+All calculations (investment, present value, gain/loss, portfolio percentage)
+are done server-side.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Performance
+- Parallel API calls using Promise.all
+- Memoized UI components
+- Lightweight client state
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Security
+- No API keys exposed
+- Scraping happens only on the server
+- Auth via HTTP-only cookies

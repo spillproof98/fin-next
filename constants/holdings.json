@@ -1,0 +1,33 @@
+[
+  { "name": "HDFC Bank", "symbol": "HDFCBANK.NS", "buyPrice": 1490, "qty": 50, "bseCode": "500180", "sector": "Financial Sector" },
+  { "name": "Bajaj Finance", "symbol": "BAJFINANCE.NS", "buyPrice": 6466, "qty": 15, "bseCode": "500034", "sector": "Financial Sector" },
+  { "name": "ICICI Bank", "symbol": "ICICIBANK.NS", "buyPrice": 780, "qty": 84, "bseCode": "532174", "sector": "Financial Sector" },
+  { "name": "Bajaj Housing", "symbol": "BAJAJHSG.NS", "buyPrice": 130, "qty": 504, "bseCode": "544252", "sector": "Financial Sector" },
+  { "name": "Savani Financials", "symbol": "SAVANIFIN.NS", "buyPrice": 24, "qty": 1080, "bseCode": "511577", "sector": "Financial Sector" },
+
+  { "name": "Affle India", "symbol": "AFFLE.NS", "buyPrice": 1151, "qty": 50, "bseCode": "AFFLE", "sector": "Tech Sector" },
+  { "name": "LTI Mindtree", "symbol": "LTIM.NS", "buyPrice": 4775, "qty": 16, "bseCode": "LTIM", "sector": "Tech Sector" },
+  { "name": "KPIT Tech", "symbol": "KPITTECH.NS", "buyPrice": 672, "qty": 61, "bseCode": "542651", "sector": "Tech Sector" },
+  { "name": "Tata Tech", "symbol": "TATATECH.NS", "buyPrice": 1072, "qty": 63, "bseCode": "544028", "sector": "Tech Sector" },
+  { "name": "BLS E-Services", "symbol": "BLSE.NS", "buyPrice": 232, "qty": 191, "bseCode": "544107", "sector": "Tech Sector" },
+  { "name": "Tanla", "symbol": "TANLA.NS", "buyPrice": 1134, "qty": 45, "bseCode": "532790", "sector": "Tech Sector" },
+  { "name": "Dmart", "symbol": "DMART.NS", "buyPrice": 3777, "qty": 27, "bseCode": "DMART", "sector": "Tech Sector" },
+  { "name": "Tata Consumer", "symbol": "TATACONSUM.NS", "buyPrice": 845, "qty": 90, "bseCode": "532540", "sector": "Tech Sector" },
+  { "name": "Pidilite", "symbol": "PIDILITIND.NS", "buyPrice": 2376, "qty": 36, "bseCode": "500331", "sector": "Tech Sector" },
+  { "name": "Tata Power", "symbol": "TATAPOWER.NS", "buyPrice": 224, "qty": 225, "bseCode": "500400", "sector": "Tech Sector" },
+  { "name": "KPI Green", "symbol": "KPIGREEN.NS", "buyPrice": 875, "qty": 50, "bseCode": "542323", "sector": "Tech Sector" },
+  { "name": "Suzlon", "symbol": "SUZLON.NS", "buyPrice": 44, "qty": 450, "bseCode": "532667", "sector": "Tech Sector" },
+  { "name": "Gensol", "symbol": "GENSOL.NS", "buyPrice": 998, "qty": 45, "bseCode": "542851", "sector": "Tech Sector" },
+
+  { "name": "Hariom Pipes", "symbol": "HARIOMPIPE.NS", "buyPrice": 580, "qty": 60, "bseCode": "543517", "sector": "Pipe Sector" },
+  { "name": "Astral", "symbol": "ASTRAL.NS", "buyPrice": 1517, "qty": 56, "bseCode": "ASTRAL", "sector": "Pipe Sector" },
+  { "name": "Polycab", "symbol": "POLYCAB.NS", "buyPrice": 2818, "qty": 28, "bseCode": "542652", "sector": "Pipe Sector" },
+  { "name": "Clean Science", "symbol": "CLEAN.NS", "buyPrice": 1610, "qty": 32, "bseCode": "543318", "sector": "Pipe Sector" },
+  { "name": "Deepak Nitrite", "symbol": "DEEPAKNTR.NS", "buyPrice": 2248, "qty": 27, "bseCode": "506401", "sector": "Pipe Sector" },
+  { "name": "Fine Organic", "symbol": "FINEORG.NS", "buyPrice": 4284, "qty": 16, "bseCode": "541557", "sector": "Pipe Sector" },
+  { "name": "Gravita", "symbol": "GRAVITA.NS", "buyPrice": 2037, "qty": 8, "bseCode": "533282", "sector": "Pipe Sector" },
+  { "name": "SBI Life", "symbol": "SBILIFE.NS", "buyPrice": 1197, "qty": 49, "bseCode": "540719", "sector": "Pipe Sector" },
+  { "name": "Infy", "symbol": "INFY.NS", "buyPrice": 1647, "qty": 36, "bseCode": "500209", "sector": "Pipe Sector" },
+  { "name": "Happeist Mind", "symbol": "HAPPSTMNDS.NS", "buyPrice": 1103, "qty": 45, "bseCode": "543237", "sector": "Pipe Sector" },
+  { "name": "Easemytrip", "symbol": "EASEMYTRIP.NS", "buyPrice": 20, "qty": 1332, "bseCode": "543272", "sector": "Pipe Sector" }
+]

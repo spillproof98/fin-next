@@ -1,0 +1,11 @@
+.card {
+  @apply bg-white rounded-2xl shadow-md;
+}
+
+.text-positive {
+  @apply text-green-600;
+}
+
+.text-negative {
+  @apply text-red-500;
+}
